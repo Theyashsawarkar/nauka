@@ -9,3 +9,22 @@ logo = "assets/logo.svg"
 shloka = "अपि चेदसि पापेभ्यः सर्वेभ्यः पापकृत्तमः ।\nसर्वं ज्ञानप्लवेनैव वृजिनं सन्तरिष्यसि ॥"
 shloka_meaning = "Even if you were the worst of all wrongdoers, you would cross all that wrong on the raft of knowledge alone."
 shloka_source = "Bhagavad Gītā 4.36"
+
+# the home page (scripts/build-site.py): the pitch and three ideas
+lead = "Docker, in the terminal."
+more = "nauka shows your containers, compose projects, images, volumes and networks on one screen, with what's attached to what, all on the keyboard."
+
+[[ideas]]
+title = "Everything Docker has"
+text = "Containers, compose, images, volumes and networks."
+icon = "layers"
+
+[[ideas]]
+title = "What's attached to what"
+text = "See which volume and network each container uses."
+icon = "eye"
+
+[[ideas]]
+title = "The same keys everywhere"
+text = "Vim keys and Space as the leader, like every Vayu tool."
+icon = "keys"
