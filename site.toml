@@ -28,3 +28,38 @@ icon = "eye"
 title = "The same keys everywhere"
 text = "Vim keys and Space as the leader, like every Vayu tool."
 icon = "keys"
+
+# the tour on the home page (made by ~/dotfiles/tour: make.sh nauka /home/yash/.cache/vayu-tours/wt-pub/nauka); times in seconds
+[tour]
+len = 37
+label = "A 37 second tour of nauka: every container, at a glance, logs and stats, live, compose stacks, images, volumes, networks"
+
+[[tour.chapters]]
+t = 0
+name = "nauka"
+keys = []
+
+[[tour.chapters]]
+t = 12.2
+name = "Every container, at a glance"
+keys = ["j", "k"]
+
+[[tour.chapters]]
+t = 16.6
+name = "Logs and stats, live"
+keys = ["2", "3"]
+
+[[tour.chapters]]
+t = 20.6
+name = "Compose stacks"
+keys = ["Tab"]
+
+[[tour.chapters]]
+t = 24.4
+name = "Images, volumes, networks"
+keys = ["Tab"]
+
+[[tour.chapters]]
+t = 33.0
+name = "Install"
+keys = []
